@@ -16,7 +16,3 @@ print("Customer name:",name)
 print("Product name:",product)
 print("Days since delivery:",days)
 print("Status:",status)
-
-
-
-  
